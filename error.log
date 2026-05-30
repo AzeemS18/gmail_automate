@@ -1,0 +1,12 @@
+Error: Invalid supabaseUrl: Must be a valid HTTP or HTTPS URL.
+Error: Invalid supabaseUrl: Must be a valid HTTP or HTTPS URL.
+    at validateSupabaseUrl (C:\Users\ssali\OneDrive\Desktop\gmail automation\node_modules\@supabase\supabase-js\dist\index.cjs:147:48)
+    at new SupabaseClient (C:\Users\ssali\OneDrive\Desktop\gmail automation\node_modules\@supabase\supabase-js\dist\index.cjs:195:19)
+    at createClient (C:\Users\ssali\OneDrive\Desktop\gmail automation\node_modules\@supabase\supabase-js\dist\index.cjs:386:9)
+    at Object.<anonymous> (C:\Users\ssali\OneDrive\Desktop\gmail automation\database.js:10:16)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)

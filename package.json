@@ -1,0 +1,22 @@
+{
+  "name": "gmail-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "upload": "node upload_reviewed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@supabase/supabase-js": "^2.88.0",
+    "dotenv": "^17.2.3",
+    "googleapis": "^169.0.0",
+    "mammoth": "^1.11.0",
+    "pdf-parse": "^1.1.1"
+  }
+}

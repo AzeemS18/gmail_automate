@@ -1,0 +1,21 @@
+[
+  {
+    "id": "cbf1578d-de60-4155-90ed-489ea7bad982",
+    "job_id": "8add5071-2597-4730-aaab-d0b8c92eb37c",
+    "candidate_id": null,
+    "resume_url": "https://tpbqoojiiotnswsefrbc.supabase.co/storage/v1/object/public/resumes/1766223510343_1766145746615__Abu-Abu_Minimalist_Resume_(1).pdf",
+    "status": "new",
+    "applied_at": "2025-12-20 09:38:02.000+00",
+    "phone": "",
+    "linkedin_url": "",
+    "portfolio_url": "",
+    "application_data": "{\"personalInfo\":{},\"education\":[],\"skills\":{},\"experienceType\":\"fresher\",\"workExperience\":[],\"projects\":[],\"certifications\":[],\"additional\":{},\"preferences\":{},\"contactDetails\":{},\"skill_fit_score\":92,\"raw_text_content\":\"\\n\\nSALIH AZEEM S\\nSTUDENT\\n6383262896\\ns.salihazeem@gmail.com\\nAbout Me\\nAmbitiously  pursuing  Computer  Science  and  Business  Systems,\\nproficient in problem solving and analytical skills. Has worked with IEEE\\nin the areas of event organization, operational support, media relations,\\nand content authorship. Wishing to be deeper engaged in IEEE matters\\nand educated further, specifically in technical and leadership fields.\\nExperience\\nIEEE Involvements\\nNon IEEE Involvements\\nContent Writer in IEEE Education Society\\nEducation\\nKPR Institute of Engineering and Technology,\\n      Coimbatore - 641 407\\nMedia Team Member including IEEE SB Officer Training,\\nWomen in Engineering, and IEEE PATH FINDER\\nVolunteer in IEEE Women in Engineering,First Year orientation program\\nTechnical Team Member  \\\"Unlocking the Benefits of Being an IEEE Student\\nand Young Professional: An Office Training Session\\\"\\nEvent Coordinator in Department of CSBS including  \\n      Fireside chat, Hackfest , Vyabha-Tech inauguration\\nCoordinator in Virtual Vista ,Fiesta 2023\\nSkills\\nTechnical Skills: Programming (C++, Python), Web Development,\\nData Analysis\\nEvent   Management: Event  Planning,  Coordination,  Team\\nManagement\\nContent  Creation:  Technical  Writing,  Blogging,  Social  Media\\nContent\\nSoft  Skills:  Leadership,  Communication,  Teamwork,  Problem-\\nSolving\\nLeadership & Club\\nInvolvement\\nExecutive Member - Software Development Club\\nExecutive Member- Youth Parliament Club\\nActive Member - Sweet Talker Club, Science Club\\nSALIH AZEEM \\nBachelor of Technology in Computer Science and Business Systems\\n(CSBS) 2023 - 2027\\nJoint Secretary - Vyabha Tech,Department of CSBS \",\"ml_category\":\"Database\",\"ml_score\":40}",
+    "acknowledgment": true,
+    "ats_score": "0",
+    "skill_fit": 92,
+    "ai_analysis": {
+      "ml_category": "Database",
+      "ml_score": 40
+    }
+  }
+]

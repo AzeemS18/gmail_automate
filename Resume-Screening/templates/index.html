@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Screener</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Resume AI Screener</h1>
+            <p>Upload a resume to check eligibility and categorization.</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <form id="uploadForm">
+                    <div class="form-group">
+                        <label for="role">Target Role (for reference)</label>
+                        <select id="role" name="role">
+                            <option value="Data Science">Data Science</option>
+                            <option value="Java Developer">Java Developer</option>
+                            <option value="Python Developer">Python Developer</option>
+                            <option value="DevOps Engineer">DevOps Engineer</option>
+                            <option value="HR">HR</option>
+                            <!-- Add more categories as per dataset -->
+                        </select>
+                    </div>
+
+                    <div class="form-group file-upload">
+                        <label for="resume">Upload Resume (PDF)</label>
+                        <input type="file" id="resume" name="resume" accept=".pdf" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Check Eligibility</button>
+                </form>
+            </div>
+
+            <div id="result" class="result-section hidden">
+                <h2>Analysis Result</h2>
+                <div class="card">
+                    <p><strong>Predicted Category:</strong> <span id="category"></span></p>
+
+                    <div class="score-container">
+                        <canvas id="scoreChart"></canvas>
+                        <div class="score-overlay" id="scoreText">0%</div>
+                    </div>
+                    <p id="reasoning" class="reasoning-text"></p>
+
+                    <div class="status" id="statusMessage"></div>
+                </div>
+                <details>
+                    <summary>View Parsed Text</summary>
+                    <p id="textPreview"></p>
+                </details>
+            </div>
+        </main>
+    </div>
+
+
+    <script>
+        // ... (Existing upload logic) ...
+        document.getElementById('uploadForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const submitBtn = document.querySelector('.submit-btn');
+            const resultDiv = document.getElementById('result');
+
+            submitBtn.textContent = 'Analyzing...';
+            submitBtn.disabled = true;
+            resultDiv.classList.add('hidden');
+
+            try {
+                const response = await fetch('/predict', {
+                    method: 'POST',
+                    body: formData
+                });
+                const data = await response.json();
+
+                if (data.error) {
+                    alert(data.error);
+                } else {
+                    document.getElementById('category').textContent = data.category;
+                    document.getElementById('reasoning').textContent = data.reasoning;
+                    document.getElementById('textPreview').textContent = data.text_preview;
+
+                    // Update Chart
+                    updateGauge(data.score);
+
+                    const targetRole = document.getElementById('role').value;
+                    const statusMsg = document.getElementById('statusMessage');
+                    if (data.score >= 70) {
+                        statusMsg.textContent = "✅ Eligible: High Match Score.";
+                        statusMsg.className = "status eligible";
+                    } else {
+                        statusMsg.textContent = `⚠️ Low Score: Resume might not be a good fit for ${targetRole}.`;
+                        statusMsg.className = "status mismatch";
+                    }
+
+                    resultDiv.classList.remove('hidden');
+
+
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('An error occurred during analysis.');
+            } finally {
+                submitBtn.textContent = 'Check Eligibility';
+                submitBtn.disabled = false;
+            }
+        });
+
+
+        // Chart.js Gauge Initialization
+        let scoreChart;
+        function initChart() {
+            const ctx = document.getElementById('scoreChart').getContext('2d');
+            scoreChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Score', 'Remaining'],
+                    datasets: [{
+                        data: [0, 100],
+                        backgroundColor: ['#3498db', '#e0e0e0'],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    rotation: -90,
+                    circumference: 180,
+                    cutout: '75%',
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: { enabled: false }
+                    }
+                }
+            });
+        }
+
+        function updateGauge(score) {
+            if (!scoreChart) initChart();
+            scoreChart.data.datasets[0].data = [score, 100 - score];
+
+            // Color based on score
+            let color = '#e74c3c'; // Red
+            if (score >= 50) color = '#f1c40f'; // Yellow
+            if (score >= 75) color = '#2ecc71'; // Green
+
+            scoreChart.data.datasets[0].backgroundColor[0] = color;
+            scoreChart.update();
+            document.getElementById('scoreText').textContent = score + '%';
+        }
+
+        // Initialize empty chart on load
+        window.onload = initChart;
+    </script>
+</body>
+
+</html>

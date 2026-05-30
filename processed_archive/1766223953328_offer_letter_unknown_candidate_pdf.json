@@ -1,0 +1,21 @@
+[
+  {
+    "id": "5c182851-505f-44d7-b8eb-25d9dfb94e05",
+    "job_id": "8add5071-2597-4730-aaab-d0b8c92eb37c",
+    "candidate_id": null,
+    "resume_url": "https://tpbqoojiiotnswsefrbc.supabase.co/storage/v1/object/public/resumes/1766223952254_Offer_Letter_Unknown_Candidate.pdf",
+    "status": "new",
+    "applied_at": "2025-12-20 09:45:12.000+00",
+    "phone": "",
+    "linkedin_url": "",
+    "portfolio_url": "",
+    "application_data": "{\"personalInfo\":{},\"education\":[],\"skills\":{},\"experienceType\":\"fresher\",\"workExperience\":[],\"projects\":[],\"certifications\":[],\"additional\":{},\"preferences\":{},\"contactDetails\":{},\"skill_fit_score\":100,\"raw_text_content\":\"\\n\\nHireX\\nGlobal Capability Center\\n123 Tech Park, Innovation City19/12/2025\\nDear Unknown Candidate,\\nWe are pleased to offer you the position of Software Engineer at HireX. \\nWe were impressed with your skills and experience, and we believe you will be a fantastic\\naddition to our team.\\n\\nTerms of Employment:\\n- Position: Software Engineer\\n- Annual Salary: $5000\\n- Start Date: 2025-12-23\\n- Location: Hybrid (Remote/Office)\\n\\nThis offer is contingent upon the successful completion of background checks. \\nWe look forward to welcoming you to the team!\\n\\nSincerely,\\nSarah Jenkins\\nHead of Talent Acquisition\",\"ml_category\":\"Database\",\"ml_score\":40}",
+    "acknowledgment": true,
+    "ats_score": "0",
+    "skill_fit": 100,
+    "ai_analysis": {
+      "ml_category": "Database",
+      "ml_score": 40
+    }
+  }
+]

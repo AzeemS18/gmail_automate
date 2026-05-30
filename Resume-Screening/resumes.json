@@ -1,0 +1,43 @@
+[
+    {
+        "id": "77d12815-d3e9-4c9c-8bd0-ae37336e81a4",
+        "created_at": "2025-12-21T03:36:24.200035Z",
+        "resume_text_content": "SALIH AZEEM S  \n \n                                                               s.salihazeem@gmail.com | +91 6383 262 896| LeetCode | Linkedin | HackerRank | GitHub  \n \n \nRECCSAR PVT.LTD | Full Stack Intern                                                                                                                                                                       Madurai | JULY 2025 \u2013 AUG 2025    \nBuilt and optimized a full-stack web platform using HTML, CSS, Bootstrap, and JavaScript , improving UI responsiveness. Designed backend APIs and \ndatabase integration using MySQL, reducing data retrieval latency  \n  \nRECCSAR PVT.LTD | AWS Cloud Computing Intern                                                                Madurai | JAN 2025 \u2013 FEB 2025  \nDeployed web applications on AWS EC2, S3, Lightsail, and Amplify , reducing server downtime by 20 %. Enhanced cloud storage ef \u03d0iciency  through \noptimized S3 bucket management and security con \u03d0igurations.    \nMicrosoft & SAP -AICTE | AI Transformative Learning with TechSaksham                                     Online | FEB 2025 \u2013 MAR 2025 \nDeveloped an AI-powered medical diagnosis system  using CNNs and NLP, improving diagnostic accuracy by 35%. Implemented predictive analytics for \nearly disease detection, reducing error rates by 25% in testing simulations.   \n \nProgramming Languages  \u2013 Python, Java, C. AI & Machine Learning  - OpenCV, Microsoft Bot Framework, Generative AI, Computer Vision, Deep Learning  \nTools / Platforms  - Git, VS Code, Excel, Oracle, OpenCV, Google Colab, Firebase Studio. Databases - MySQL, Oracle. Framework  \u2013 \u03d0lask, PyTorch, Node API \n \nB.Tech in  Computer Science and Business System                                                                                                                                                                                      CGPA: 8.35/10 \nHonours Specialization in Arti\u03d0icial Intelligen ce and Machine Learning                                                                                                                                             GPA: 8.00/10  \n \n \nDisaster Management Drone (Hardware Project)   \n\uf0b7 Built a hexacopter drone  integrated with thermal \nimaging to detect alive and deceased individuals in disaster \nzones. Achieved a 40% reduction in disaster response \ntime by automating search-and-rescue operations. \n\uf0b7 Tech stack: Python, Robotic Operating System (ROS), \nThermal Camera, FlySky, ArduPilot, Raspberry Pi 5  \nAI swarm Intelligence for Drone ( simulation project  )                                                                                                            \n\uf0b7 Developed an AI-driven swarm intelligence system  \nimproving drone path optimization by 35%  and enhanced \ncommunication ef \u03d0iciency by 40% , reducing coverage time \nin disaster simulations. \n\uf0b7 Tech stack: Django, Python, HTML, CSS, JavaScript, Gen AI, \nTensorFlow Automated Guided Vehicle  (Hardware Project)  \n\u2022 Designed a line-follower AGV robot  to automate logistics and \nassembly-line deliveries in factories. Increased material \ntransport ef \u03d0iciency by 50% and reduced costs by 30% \n\u2022 Tech stack: Python, Robotic Operating System (ROS), Num Py, \nOpenCV, DC Motor, Arduino Nano, IR Sensor  \nPID to Digital Intelligence ( ABB project )  \n\u2022 Developed an AI-powered P&ID decoder  to convert scanned \npiping diagrams into  DEXPI and CAD-ready DXF  formats. \nReduced manual conversion time by 75%  \n\u2022 Tech stack:YOLO V11, Tesseract,  Faster RCNN, Gen AI, \nAutoCAD\n \n \n\u2022 Won 1st Prize in Garuda India Hackathon(Prize Rs. 1,00,000 ),               \n\u2022 Won 1st Prize in Line Follower Bot event held at Sri Krishna \nCollege of Engineering and Technology, Coimbatore. \n\u2022 Won 2nd Prize in Global Hackathon, Hyderabad. \n\u2022 Won 2nd Prize in Adya Hackathon by KPRIET , Coimbatore. \n\u2022 Won 2nd Prize in Coding Competition in IEEE Submit, Hyderabad \n\u2022 Won 2nd Prize in Drone Race competition held at Sri Krishna \nCollege of Engineering and Technology, Coimbatore. \n\u2022 Won 2nd Prize in BYTZTROM\u201925 Hackathon by Mohamed Sathak \nEngineering College , Ramanathapuram. \n\u2022 Won 1st Prize in Cryptera 25 Hackathon by CIT Coimbatore. \n\u2022 Won 2nd Prize in SpectraX Project Expo by KPRIET , Coimbatore. \n\u2022 Won 4th Prize in InnovSense by KPRIET , Coimbatore. \n\u2022 Won 1st Prize in Idea Pitch by IEEE QT3 18.0, Coimbatore.  \n \n \u2022 Vyabatech | Vice President(Student Association of CSBS) \n \u2022 IEEE Education Society | Chair  \n \u2022 IEEE Student Branch | Branding Team  \n \n \u2022 AWS Cloud and DevOps - Vardhaman College of Engineering, Hyderabad.  \n\u2022  Machine Learning and Deep Learning - NPTEL  \n\u2022 AI for Beginners - HP.  \n\u2022 Training a New Model - Infosys.  \n\u2022  Business Ethics - NPTEL . \n\u2022 Oracle Cloud Infrastructure 2025 Certi \u03d0ied Generative AI Professional . \n\u2022 Python Developer \u2013 MongoDB. \n\u2022 Oracle Data Platform 2025 Certi \u03d0ied Foundations Associate  \u2013 Oracle. \n Experience  \nSkills \nEducation  \nProjects  KPR Institute of Engineering And Technology , Coimbatore  \nAchievements  \nCerti\u03d0ications  Leadership  Activities  ",
+        "file_name": "23CB043_SALIH AZEEM.pdf",
+        "file_url": "C:\\Users\\ssali\\resume ml\\Resume-Screening\\artifacts\\23CB043_SALIH AZEEM.pdf",
+        "ats_score": "60",
+        "ai_analysis": {
+            "score": 60,
+            "reasoning": "The candidate demonstrates foundational cloud exposure with AWS (EC2, S3, Lightsail, Amplify) and experience with Git and Python, which are relevant for a DevOps role. They also exhibit strong problem-solving and learning capabilities through numerous projects and hackathon achievements. However, the resume lacks explicit experience with core DevOps tools such as containerization (Docker, Kubernetes), CI/CD pipelines (e.g., Jenkins, GitLab CI/CD, GitHub Actions), and Infrastructure as Code (Terraform, Ansible). The overall profile is heavily weighted towards AI/ML and Robotics, rather than core infrastructure and operations.",
+            "experience": "Fresher",
+            "skills": [
+                "AWS (EC2, S3, Lightsail, Amplify)",
+                "Python",
+                "Git",
+                "MySQL",
+                "Security Configurations (AWS)",
+                "Web Application Deployment",
+                "Optimized S3 bucket management"
+            ],
+            "role": "DevOps Engineer"
+        },
+        "status": "new",
+        "interview_date": null,
+        "email_body": null,
+        "attachment_path": null,
+        "matched_skills": [
+            "AWS (EC2, S3, Lightsail, Amplify)",
+            "Python",
+            "Git",
+            "MySQL",
+            "Security Configurations (AWS)",
+            "Web Application Deployment",
+            "Optimized S3 bucket management"
+        ],
+        "owner_id": null,
+        "role": "DevOps Engineer",
+        "skill_fit": 60,
+        "experience": "Fresher",
+        "resume_text": null
+    }
+]

@@ -1,0 +1,8 @@
+flask
+numpy
+PyPDF2
+nltk
+google-generativeai
+python-dotenv
+scikit-learn
+pandas

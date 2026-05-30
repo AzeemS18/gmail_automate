@@ -1,0 +1,20 @@
+[
+  {
+    "id": "a2d281f0-638e-46da-b524-7814a24dce80",
+    "job_id": "8add5071-2597-4730-aaab-d0b8c92eb37c",
+    "candidate_id": null,
+    "resume_url": "https://tpbqoojiiotnswsefrbc.supabase.co/storage/v1/object/public/resumes/1766210467099_Praemjith_P_R.pdf",
+    "status": "new",
+    "applied_at": "2025-12-20 05:54:20.000+00",
+    "phone": "",
+    "linkedin_url": "",
+    "portfolio_url": "",
+    "application_data": "{\"personalInfo\":{},\"education\":[],\"skills\":{},\"experienceType\":\"\",\"workExperience\":[],\"projects\":[],\"certifications\":[],\"additional\":{},\"preferences\":{},\"contactDetails\":{},\"raw_text_content\":\"\\n\\nPraemjith P Rprpraemjith@gmail.com\\nLinkedIn  —  GitHub  —  LeetCode+91 9042553886\\nProfessional Summary\\nFull Stack Developer and AI enthusiast with hands-on experience in Django, React, REST APIs, and data-driven systems.\\nProven ability to build scalable web applications, AI-powered automation tools, and intelligent career-focused platforms.\\nCore Competencies:  Full Stack Development, RESTful API Design, Authentication Systems, Database Design, Machine\\nLearning, AI Applications, Cloud Deployment, MVC Architecture, Problem Solving\\nEducation\\n• KPR Institute of Engineering and Technology, Coimbatore\\nB.Tech – Artificial Intelligence and Data ScienceCGPA: 8.36 (2023–Present)\\n• Raja Matric Hr. Sec. School, Rameshwaram\\nHigher Secondary Certificate95.5% (2022–2023)\\nExperience\\n• Web Development Intern – Techciti Technologies Pvt. Ltd.:  Developed Django authentication modules and 10+\\nRESTful APIs, optimized SQLite/MySQL queries, and integrated backend services with frontend components.\\n• AI Safety Trainee – Alpha Business Solutions Pvt. Ltd.:  Validated AI workflows, tested system behavior, and\\nensured platform safety and compliance standards.\\nProjects\\n• AI Powered Job Application Tracker:  AI-based platform to track job applications, automate reminders, and analyze\\nresume–job matching. Tech: Django, React, NLP, REST APIs\\n• LaTeX Resume Builder & ATS Score Analyzer:  Generated professional LaTeX resumes and computed ATS scores\\nusing keyword matching and formatting analysis. Tech: Python, LaTeX, NLP\\n• AI Career Agent:  AI-driven assistant for career guidance, skill-gap analysis, resume feedback, and learning roadmaps.\\nTech: Python, NLP, Generative AI\\nAchievements\\n• 1st Prize – Garuda India Hackathon:  Won among 46 teams for an innovative autonomous solution.\\n• Top–5 Finish – IIT Bombay Techfest (Cozmo Clench):  Secured a top–5 position in a national-level robotics\\ncompetition.\\n• 2nd Prize – IEEE Leadership Summit Global Hack:  Global-level IEEE hackathon; AI solution development and\\nAWS/DevOps exposure.\\n• 3rd Prize – NIT Trichy Pragyan:  Built an autonomous system for Robo Blend competition.\\nCourses Completed\\n• NPTEL – Cloud Computing (Elite)\\n• NPTEL – Social Network Analysis (Elite)\\n• NPTEL – Data Analytics with Python (Elite)\\nTechnical Skills\\n• Programming:  Python, JavaScript, Java, C, SQL\\n• Frontend:  React.js, HTML, CSS, Bootstrap\\n• Backend:  Django, Node.js, Express.js, REST APIs, JWT\\n• Databases:  MySQL, MongoDB, SQLite\\n• ML & AI: Scikit-learn, NLP, OpenCV, TensorFlow, Keras\\n• Tools:  Git, GitHub, VS Code, Jupyter, Google Colab\\n• Deployment:  Streamlit, Vercel, Netlify, AWS EC2/S3\",\"ml_category\":\"Database\",\"ml_score\":40}",
+    "acknowledgment": true,
+    "ats_score": "0",
+    "ai_analysis": {
+      "ml_category": "Database",
+      "ml_score": 40
+    }
+  }
+]
